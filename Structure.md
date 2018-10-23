@@ -45,7 +45,7 @@ We can add these extension-functions in two ways:
 I choose for option 2.
 
 
-## The builders
+## Builders
 The builders are wrappers around KotlinPoet-wrappers.
 They accept an constructor with two elements: 
  - the Accessor, which will be used to add the modifiers to the builder.
@@ -57,7 +57,7 @@ It also modifies the builder in ways where it doesn't make sense to create the w
 For the builders we also write a TopLevelBuilder.
 These builders are a stripped-down variant for the normal builders and are used for the build-functions: buildClass, buildFunc, etc. 
 
-## the tests
+## Tests
 The test are the most important part of the code. 
 Not only because it tests the functionality, but also because it shwos if the DSL is working.
 A test can most of the time tell if a particular design makes sense, or not, or if it is possible or not.
